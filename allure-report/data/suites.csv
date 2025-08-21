@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","12060","Cadastro com email já existente","","Wed Aug 20 22:12:08 BRT 2025","passed","Wed Aug 20 22:12:20 BRT 2025","","Cadastro de Usuário","",""
+"","17761","Cadastro com sucesso","","Wed Aug 20 22:11:50 BRT 2025","passed","Wed Aug 20 22:12:08 BRT 2025","","Cadastro de Usuário","",""
+"","15682","Login com sucesso","","Wed Aug 20 22:13:40 BRT 2025","failed","Wed Aug 20 22:13:56 BRT 2025","","Login de Usuário","",""
+"","29337","Deve deletar a conta com sucesso","","Wed Aug 20 22:13:10 BRT 2025","passed","Wed Aug 20 22:13:39 BRT 2025","","Deletar Conta","",""
+"","11657","Fluxo completo de compra","","Wed Aug 20 22:12:57 BRT 2025","passed","Wed Aug 20 22:13:09 BRT 2025","","Fluxo de Compra","",""
+"","19729","Login com falha","","Wed Aug 20 22:13:56 BRT 2025","passed","Wed Aug 20 22:14:16 BRT 2025","","Login de Usuário","",""
